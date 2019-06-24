@@ -23,8 +23,8 @@ class SigmaProver {
             var y = statement['y'][0].getVector()[0];
             var yBar = statement['y'][1].getVector()[0];
             var z = statement['z'];
-            var zSquared = statement['z'].redMul(statement['z']);
-            var zCubed = statement['z'].redMul(zSquared);
+            var zSquared = z.redMul(z);
+            var zCubed = z.redMul(zSquared);
 
             var kR = bn128.randomScalar();
             var kX = bn128.randomScalar();
